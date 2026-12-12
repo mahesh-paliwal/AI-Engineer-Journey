@@ -9,6 +9,8 @@
 # print(a % b) #Modulus
 # print(a ** b) #Exponentiation
 
+# ------------------------------------------------------
+
 
 # a = 20
 # b = 10
@@ -21,12 +23,18 @@
 # print(a <= b)
 
 
+# ---------------------------------------------------------
+
+
 # age = int(input("Enter your age: "))
 
 # if age >= 18:
 #     print("You are eligible for voting")
 # else:
 #     print("You are not eligible for voting")
+
+
+# ----------------------------------------------------------
 
 
 # marks = int(input("Enter your marks: "))
@@ -41,6 +49,9 @@
 #     print("Grade: D")
 
 
+# ------------------------------------------------------------
+
+
 # a = 16
 # b = 5
 
@@ -49,12 +60,17 @@
 # print(a * b) #Multiplication
 # print(a / b) #Division
 
+
+# --------------------------------------------------------------
+
 # number = int(input("Enter a number: "))
 
 # if number % 2 == 0:
 #     print(f"{number} is an even number")
 # else:
 #     print(f"{number} is an odd number")
+
+# --------------------------------------------------------------
 
 
 num1 = 25
