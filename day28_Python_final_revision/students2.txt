@@ -1,0 +1,8 @@
+Name: Mahesh
+Age: 25
+Marks: 85
+-------------------
+Name: Rakesh
+Age: 23
+Marks: 25
+-------------------
